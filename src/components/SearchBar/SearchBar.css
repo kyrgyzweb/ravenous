@@ -1,0 +1,26 @@
+.SearchBar {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .SearchBar-sort-options {
+    margin-bottom: 20px;
+  }
+  
+  .SearchBar-sort-options button {
+    margin: 0 10px;
+  }
+  
+  .SearchBar-fields {
+    margin-bottom: 20px;
+  }
+  
+  .SearchBar-fields input {
+    margin: 0 10px;
+    padding: 10px;
+  }
+  
+  .SearchBar-submit {
+    padding: 10px 20px;
+  }
+
